@@ -735,7 +735,7 @@ const translations = {
       send: "SEND"
     },
     contact: {
-      phone: "+1 (407) 555-1234",
+      phone: "+55 (31) 99632-6525",
       email: "gmportolima25@gmail.com"
     },
     dynamicWords: ["WEB", "FRONT-END", "BACK-END"],
